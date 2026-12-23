@@ -26,7 +26,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about us" className="py-24 bg-slate-950 relative">
+    <section id="about us" className="relative z-10 mx-auto grid max-w-[1450px] grid-cols-1 items-center gap-12 px-6 pb-10 pt-8 lg:grid-cols-[0.95fr_1.05fr] lg:px-10">
       {/*}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -92,7 +92,47 @@ export default function About() {
         </div>
       </div>
       */}
-    </section>
+
+
+{/* Background Decorations */}
+<div className="absolute -left-20 -top-20 h-64 w-64 rounded-full bg-purple-800/40 blur-3xl" />
+<div className="absolute -bottom-32 -right-20 h-96 w-96 rounded-full bg-purple-700/30 blur-3xl" />
+
+<div>
+
+          {/* Section Label */}
+          <div className="mb-6 flex items-center gap-6">
+            <span className="h-[3px] w-14 bg-purple-500" />
+
+            <span className="text-sm tracking-[7px] text-purple-200">
+              ABOUT US
+            </span>
+          </div>
+
+          {/* Main Heading */}
+          <h1 className="mb-7 text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl xl:text-[56px]">
+            Empowering{" "}
+            <span className="text-purple-400">Ideas.</span>
+
+            <br />
+
+            Building{" "}
+            <span className="text-purple-400">Tomorrow.</span>
+          </h1>
+
+          {/* Description */}
+          <p className="mb-5 text-base leading-8 text-gray-300 md:text-lg">
+            E-Cell GKV is the entrepreneurial cell of Gurukul
+            Kangri Vishwavidyalaya, dedicated to nurturing
+            innovation, fostering startup culture and bridging
+            the gap between ideas and impact. We provide a
+            platform for young minds to explore, learn and
+            grow — through workshops, competitions, and
+            initiatives that inspire a spirit of entrepreneurship.
+          </p>
+</div>
+      
+      </section>
    
 
   );
