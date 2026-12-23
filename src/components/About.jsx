@@ -26,11 +26,12 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-24 bg-slate-950 relative">
+    <section id="about us" className="py-24 bg-slate-950 relative">
+      {/*}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          {/* Left Column: Story & Vision */}
+           Left Column: Story & Vision 
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold tracking-wide uppercase">
               Heritage Meets High-Tech
@@ -65,7 +66,7 @@ export default function About() {
             </div>
           </div>
 
-          {/* Right Column: 4 Pillars Cards */}
+           Right Column: 4 Pillars Cards 
           <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {pillars.map((pillar) => {
               const Icon = pillar.icon;
@@ -90,6 +91,9 @@ export default function About() {
 
         </div>
       </div>
+      */}
     </section>
+   
+
   );
 }

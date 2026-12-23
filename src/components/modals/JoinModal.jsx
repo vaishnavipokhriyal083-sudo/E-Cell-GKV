@@ -194,4 +194,4 @@ export default function JoinModal({ isOpen, onClose }) {
       </div>
     </div>
   );
-}
+} 
