@@ -16,7 +16,7 @@ export default function Navbar({ onOpenJoinModal, onOpenPitchModal }) {
 
   const navLinks = [
     {name: 'Home', href: '#home'},
-    { name: 'About us', href: '#about us' },
+    { name: 'About', href: '#about' },
     { name: 'Gallery', href: '#Gallery' },
     { name: 'Events', href: '#events' },
     { name: 'Team', href: '#team' },
