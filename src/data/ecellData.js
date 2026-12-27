@@ -118,23 +118,5 @@ export const EVENTS = [
 ];
 
 
-export const TEAM_MEMBERS = [
-  {
-    name: '2025-2026',
-    department: 'Faculty of Engineering & Technology, GKV',
-    image: '',
-    bio: 'Dream Bigger. Build Better. Innovate More. Grow Together',
-    type: '2025-2026'
-  },
-  {
-    name: '2026-2027',
-    department: 'Faculty of Engineering & Technology, GKV',
-    image: groupImage ,
-    bio: 'Passionate about deep-tech ecosystems, hackathons, and fostering student founder networks.',
-    type: '2026-2027'
-  },
-  
-];
-
 
 
