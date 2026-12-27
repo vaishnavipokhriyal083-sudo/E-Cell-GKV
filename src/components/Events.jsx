@@ -19,26 +19,29 @@ export default function Events({ onSelectEvent }) {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">
-              Happenings & Summits
+              Happenings, Innovation & Entrepreneurship
             </span>
             <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-              Events & Competitions
+              Events <span className="text-purple-400">&</span> Competitions
             </h2>
             <p className="mt-2 text-slate-400 text-sm sm:text-base max-w-xl">
-              Immerse yourself in keynote conferences, intense hackathons, and high-stakes pitch arenas held at GKV Haridwar.
+              Discover opportunities to learn, innovate, collaborate, and build. From inspiring 
+              entrepreneurial summits and interactive workshops to exciting hackathons and startup 
+              competitions, E-Cell GKV brings together aspiring entrepreneurs, innovators, and future
+               leaders to turn ideas into action.
             </p>
           </div>
 
           {/* Filter Pills */}
-          <div className="flex items-center gap-2 bg-slate-900 p-1.5 rounded-xl border border-slate-800 self-start md:self-auto">
+          <div className="flex items-center gap-2 bg-slate-900 p-1.5 rounded-xl border border-purple-800 self-start md:self-auto">
             {['all', 'upcoming', 'past'].map((tab) => (
               <button
                 key={tab}
                 onClick={() => setFilter(tab)}
                 className={`px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold capitalize transition-all ${
                   filter === tab
-                    ? 'bg-emerald-500 text-slate-950 shadow-md'
-                    : 'text-slate-400 hover:text-white'
+                    ? 'bg-purple-500 text-slate-950 shadow-md'
+                    : 'text-purple-400 hover:text-white'
                 }`}
               >
                 {tab}
@@ -54,7 +57,7 @@ export default function Events({ onSelectEvent }) {
               key={evt.id}
               className={`bg-slate-900/70 border rounded-2xl p-7 transition-all duration-300 flex flex-col justify-between ${
                 evt.isUpcoming
-                  ? 'border-slate-800 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-950/20'
+                  ? 'border-slate-800 hover:border-purple-500/50 hover:shadow-2xl hover:shadow-purple-950/20'
                   : 'border-slate-800/50 opacity-80'
               }`}
             >
@@ -72,7 +75,7 @@ export default function Events({ onSelectEvent }) {
                   <span
                     className={`text-xs font-semibold px-2.5 py-0.5 rounded-full ${
                       evt.isUpcoming
-                        ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
+                        ? 'bg-emerald-500/15 text-purple-300 border border-purple-500/30'
                         : 'bg-slate-800 text-slate-400'
                     }`}
                   >

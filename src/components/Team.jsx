@@ -12,26 +12,27 @@ export default function Team() {
   });
 
   return (
-    <section id="team" className="py-24 bg-slate-950 relative border-t border-slate-900">
+    <section id="team" className="py-24 bg-slate-950 relative border-t border-purple-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <span className="text-xs font-bold uppercase tracking-wider text-teal-400 bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full">
+          <span className="text-xs font-bold uppercase tracking-wider text-purple-400 bg-teal-500/10 border border-purple-500/20 px-3 py-1 rounded-full">
             People Behind E-Cell
           </span>
           <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-            Leadership & Mentors
+            Leadership <span className="text-purple-400">&</span> Mentors
           </h2>
-          <p className="mt-3 text-slate-400 text-base">
-            Backed by experienced university faculty and executed by high-energy student innovators committed to elevating GKV's startup ecosystem.
+          <p className="mt-3 text-slate-300 text-base">
+            Meet the passionate minds behind E-Cell GKV, a team of innovators,
+             leaders, and aspiring entrepreneurs working together to build a culture 
+             of innovation, creativity, and entrepreneurship.
           </p>
 
           {/* Filter tabs */}
-          <div className="mt-8 inline-flex items-center gap-2 bg-slate-900 p-1.5 rounded-xl border border-slate-800">
+          <div className="mt-8 inline-flex items-center gap-2 bg-slate-900 p-1.5 rounded-xl border border-purple-800">
             {[
               { id: 'all', label: 'All Team' },
-              { id: 'core', label: 'Student Executive Body' },
               { id: 'mentor', label: 'Faculty & Mentors' }
             ].map((tab) => (
               <button
@@ -39,7 +40,7 @@ export default function Team() {
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
                   activeTab === tab.id
-                    ? 'bg-emerald-500 text-slate-950 shadow-md'
+                    ? 'bg-purple-500 text-slate-950 shadow-md'
                     : 'text-slate-400 hover:text-white'
                 }`}
               >
@@ -54,10 +55,10 @@ export default function Team() {
           {filteredTeam.map((member) => (
             <div
               key={member.name}
-              className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 transition-all duration-300 hover:border-slate-700 hover:bg-slate-900 flex flex-col justify-between group"
+              className="bg-slate-900/60 border border-purple-800 rounded-2xl p-6 transition-all duration-300 hover:border-slate-700 hover:bg-slate-900 flex flex-col justify-between group"
             >
               <div>
-                <div className="flex items-center gap-4 mb-4">
+                <div className="flex items-center gap-3 mb-3">
                   <img
                     src={member.image}
                     alt={member.name}

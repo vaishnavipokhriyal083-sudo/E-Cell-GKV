@@ -39,10 +39,10 @@ export default function About() {
 
   return (
     <section
-      id="about"
-      className="relative isolate mx-auto max-w-[1450px] overflow-hidden px-6 pb-10 pt-8 text-white lg:px-10"
-    >
-
+        id="about"
+        className="relative scroll-mt-30 isolate mx-auto max-w-[1450px] overflow-hidden px-6 pb-10 pt-24 text-white lg:px-10"
+        >
+          
       {/* Background Decorations */}
       <div className="pointer-events-none absolute -left-20 -top-20 -z-10 h-64 w-64 rounded-full bg-purple-800/40 blur-3xl" />
 
@@ -50,10 +50,10 @@ export default function About() {
 
 
       {/* Main About Section */}
-      <div className="relative z-10 grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+      <div className="relative z-10 grid grid-cols-1 items-center gap-10 xl:grid-cols-[1.1fr_0.9fr]">
 
         {/* LEFT SIDE - TEXT CONTENT */}
-        <div className="w-full">
+        <div className="w-full min-w-0">
 
           {/* Section Label */}
           <div className="mb-6 flex items-center gap-6">
@@ -135,10 +135,9 @@ export default function About() {
 
 
         {/* RIGHT SIDE - CAMPUS IMAGE */}
-        <div className="relative w-full">
+        <div className="relative w-full min-w-0">
 
-          <div className="relative h-[300px] overflow-hidden rounded-[45px_0_0_35px] border-[3px] border-purple-400 shadow-[0_0_35px_rgba(168,85,247,0.18)] sm:h-[400px] lg:h-[465px]">
-
+         <div className="relative h-[280px] w-full overflow-hidden rounded-[35px] border-[3px] border-purple-400 shadow-[0_0_35px_rgba(168,85,247,0.18)] sm:h-[380px] xl:h-[465px]">
             <img
               src={cllgimage}
               alt="E-Cell GKV University Campus"

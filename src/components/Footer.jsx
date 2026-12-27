@@ -62,6 +62,7 @@ export default function Footer() {
               <li><a href="#events" className="hover:text-emerald-400 transition-colors">Events </a></li>
               <li><a href="#team" className="hover:text-emerald-400 transition-colors">Core Team & Mentors</a></li>
               <li><a href="#gallery" className="hover:text-emerald-400 transition-colors">Gallery</a></li>
+              <li><a href="#contact us" className="hover:text-emerald-400 transition-colors">Contact Us</a></li>
             </ul>
           </div>
 
