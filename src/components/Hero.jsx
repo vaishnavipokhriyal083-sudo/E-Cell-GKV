@@ -6,3 +6,4 @@ export default function Hero({ onOpenPitchModal, onOpenJoinModal }) {
     </section>
   );
 }
+

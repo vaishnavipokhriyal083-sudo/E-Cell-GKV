@@ -14,6 +14,18 @@ export default function Events({ onSelectEvent }) {
   return (
     <section id="events" className="py-24 bg-slate-950 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          {/* Top Left Purple Glow */}
+    <div className="absolute top-0 left-0 w-72 h-72
+      bg-purple-600/30 rounded-full blur-[120px]
+      pointer-events-none">
+    </div>
+
+    {/* Bottom Right Purple Glow */}
+    <div className="absolute bottom-0 right-0 w-80 h-80
+      bg-indigo-500/40 rounded-full blur-[130px]
+      pointer-events-none">
+    </div>
+
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
