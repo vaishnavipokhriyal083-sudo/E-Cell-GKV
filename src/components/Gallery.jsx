@@ -227,11 +227,7 @@ export default function Gallery() {
                 bg-gradient-to-t from-[#10051f]/80
                 via-transparent to-transparent" />
 
-              <div className="absolute top-4 left-4
-                px-4 py-2 rounded-full bg-purple-700/80
-                backdrop-blur-md text-white text-xs font-semibold">
-                Current Team
-              </div>
+             
 
             </div>
 
