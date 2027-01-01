@@ -1,158 +1,115 @@
 import React from 'react';
-import { ArrowLeft, Linkedin, GraduationCap } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
+import { FaLinkedin } from 'react-icons/fa';
+import Navbar from "../Navbar";
 
-const CORE_TEAM = [
-  {
-    id: 1,
-    name: 'Member Name 1',
-    role: 'President',
-    department: 'Core Team',
-    image: '/images/member1.jpg',
-    linkedin: '#',
-  },
-  {
-    id: 2,
-    name: 'Member Name 2',
-    role: 'Vice President',
-    department: 'Core Team',
-    image: '/images/member2.jpg',
-    linkedin: '#',
-  },
-  {
-    id: 3,
-    name: 'Member Name 3',
-    role: 'Technical Head',
-    department: 'Core Team',
-    image: '/images/member3.jpg',
-    linkedin: '#',
-  },
-  {
-    id: 4,
-    name: 'Member Name 4',
-    role: 'Marketing Head',
-    department: 'Core Team',
-    image: '/images/member4.jpg',
-    linkedin: '#',
-  },
+const images = import.meta.glob(
+  '../teamimg/**/*.{png,jpg,jpeg,webp,PNG,JPG,JPEG}',
+  { eager: true, import: 'default' }
+);
+const img = (name) =>
+  Object.entries(images).find(([path]) => path.endsWith(`/${name}`))?.[1];
+
+// Put your name, image file name and LinkedIn link here
+const president = {
+  name: 'Ashish Madhup',
+  role: 'President',
+  file: 'president1.png',
+  linkedin: 'https://www.linkedin.com/in/ashishmadhup/',
+};
+
+const vicePresidents = [
+  { name: 'Mansi Pokhriyal', role: 'Member', file: 'v1.png', linkedin: '' },
+  { name: 'Satyam kumar ', role: 'Member', file: 'v2.png', linkedin: '' },
+  { name: 'Sudhish Kumar ', role: 'Member', file: 'v3.png', linkedin: '' },
+  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v4.png', linkedin: '' },
+    { name: 'Harshit Kansal', role: 'Member', file: 'v5.png', linkedin: '' },
+  { name: 'Satyam kumar ', role: 'Member', file: 'v6.png', linkedin: '' },
+  { name: 'Sudhish Kumar ', role: 'Member', file: 'v7.png', linkedin: '' },
+  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v8.png', linkedin: '' },
+    { name: 'Satyam kumar ', role: 'Member', file: 'v9.png', linkedin: '' },
+  { name: 'Sudhish Kumar ', role: 'Member', file: 'v10.png', linkedin: '' },
+  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v11.png', linkedin: '' },
+  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v12.png', linkedin: '' },
+  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v13.png', linkedin: '' },
 ];
 
-export default function Team2025() {
+function MemberCard({ name, role, file, linkedin }) {
 
+  
   return (
-    <section className="min-h-screen bg-[#080B18] text-white py-16 px-6">
+    
+    
 
+    <div className="w-full max-w-xs flex flex-col items-center text-center">
+      <div className="w-56 aspect-[3/4] rounded-2xl overflow-hidden">
+
+      {/* Background Decorations */}
+      <div className="pointer-events-none absolute -left-20 -top-20 -z-10 h-64 w-64 rounded-full bg-purple-800/40 blur-3xl" />
+
+      <div className="pointer-events-none absolute -bottom-32 -right-20 -z-10 h-96 w-96 rounded-full bg-purple-700/30 blur-3xl" />
+
+        <img
+          src={img(file)}
+          alt={name}
+          className="block w-full h-full object-cover object-top"
+        />
+      </div>
+
+      <h3 className="mt-5 text-xl font-bold break-words">{name}</h3>
+      <p className="mt-1 text-xs uppercase tracking-widest text-purple-400">{role}</p>
+
+      {linkedin && (
+        <a
+          href={linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${name} on LinkedIn`}
+          className="mt-3 text-[#0A66C2] hover:scale-110 transition"
+        >
+          <FaLinkedin size={32} />
+        </a>
+      )}
+    </div>
+  );
+}
+
+function Heading({ children }) {
+  return (
+    <h2 className="text-2xl font-bold text-center underline underline-offset-8 mb-10">
+      {children}
+    </h2>
+  );
+}
+
+export default function Team2026() {
+  return (
+    <section className="min-h-screen overflow-x-hidden bg-[#080B18] text-white py-16 px-6">
       <div className="max-w-7xl mx-auto">
-
-        {/* Back Button */}
         <button
-          onClick={() => {
-            window.location.href = '/';
-          }}
-          className="flex items-center gap-2 text-purple-400
-            hover:text-purple-300 mb-12 transition"
+          onClick={() => { window.location.href = '/'; }}
+          className="flex items-center gap-2 text-purple-400 hover:text-purple-300 mb-12 transition"
         >
           <ArrowLeft size={20} />
           Back to Website
         </button>
 
-        {/* Heading */}
-        <div className="text-center mb-16">
+        <h1 className="text-3xl sm:text-5xl font-extrabold text-center mb-16">
+          E-Cell 2025-2026
+        </h1>
 
-          <p className="text-purple-400 font-semibold
-            tracking-widest uppercase mb-4">
-            E-Cell GKV
-          </p>
-
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            Our Core Team
-            <span className="text-purple-400"> 2026–2027</span>
-          </h1>
-
-          <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-            Meet the passionate individuals driving innovation,
-            entrepreneurship, and creativity at E-Cell GKV.
-          </p>
-
-          <div className="flex justify-center items-center
-            gap-2 text-gray-400 mt-6">
-            <GraduationCap size={20} />
-            Faculty of Engineering & Technology, GKV
-          </div>
-
+        <Heading>President</Heading>
+        <div className="flex justify-center mb-20">
+          <MemberCard {...president} />
         </div>
 
-        {/* Core Team Members */}
-        <div className="grid grid-cols-1 sm:grid-cols-2
-          lg:grid-cols-3 xl:grid-cols-4 gap-8">
-
-          {CORE_TEAM.map((member) => (
-
-            <div
-              key={member.id}
-              className="group bg-[#11172B]
-                border border-purple-400/20
-                rounded-2xl overflow-hidden
-                hover:border-purple-400
-                hover:shadow-xl hover:shadow-purple-500/10
-                transition-all duration-300"
-            >
-
-              {/* Member Image */}
-              <div className="h-72 overflow-hidden
-                bg-gradient-to-br from-purple-900 to-slate-900">
-
-                <img
-                  src={member.image}
-                  alt={member.name}
-                  className="w-full h-full object-cover
-                    group-hover:scale-105
-                    transition-transform duration-500"
-                />
-
-              </div>
-
-              {/* Member Information */}
-              <div className="p-6">
-
-                <p className="text-purple-400 text-sm
-                  font-medium mb-2">
-                  {member.department}
-                </p>
-
-                <h2 className="text-xl font-bold mb-2">
-                  {member.name}
-                </h2>
-
-                <p className="text-gray-400 mb-5">
-                  {member.role}
-                </p>
-
-                <div className="border-t border-white/10 pt-4">
-
-                  <a
-                    href={member.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`LinkedIn profile of ${member.name}`}
-                    className="inline-flex items-center gap-2
-                      text-purple-400 hover:text-purple-300"
-                  >
-                    <Linkedin size={20} />
-                    LinkedIn Profile
-                  </a>
-
-                </div>
-
-              </div>
-
-            </div>
-
+        <Heading>Team</Heading>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-14 justify-items-center max-w-4xl mx-auto">
+          {vicePresidents.map((member) => (
+            <MemberCard key={member.file} {...member} />
           ))}
-
         </div>
-
       </div>
-
     </section>
   );
 }

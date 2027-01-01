@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X, Rocket, Sparkles, ChevronRight } from 'lucide-react';
 import logo from "./LOGO.png";
 
-export default function Navbar({ onOpenJoinModal, onOpenPitchModal }) {
+export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 

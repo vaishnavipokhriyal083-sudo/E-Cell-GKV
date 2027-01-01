@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, MapPin, Phone, Clock, Send, CheckCircle2, Linkedin, Instagram } from 'lucide-react';
+import { Mail, MapPin, Phone, Clock, Send, CheckCircle2, Linkedin, Instagram, Youtube } from 'lucide-react';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -91,7 +91,7 @@ export default function Contact() {
               </div>
             </div>
              <div className="flex items-center gap-5 pt-2 ">
-              <a href="https://www.linkedin.com/company/YOUR-PAGE/"
+              <a href="https://www.linkedin.com/company/ecell-gkv/home/?viewAsMember=true"
                  target="_blank"
                  rel="noopener noreferrer"
                  className="no-underline text-white hover:text-purple-400"
@@ -100,11 +100,19 @@ export default function Contact() {
 
 
 
-              <a href="https://www.instagram.com/ecellgkv?lqvp=bmJqdmdta2Fhb2Vo"
+              <a href="https://www.instagram.com/ecellgkv?fqnt=bmJqdmdta2Fhb2Vo"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="no-underline text-white hover:text-purple-400">
                 <Instagram className="w-9 h-9 text-purple-900" />
+              </a>
+
+              <a href="https://youtube.com/@ecellgkv?si=owhDcscZWeqKzCWU"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="E-Cell GKV on YouTube"
+                className="no-underline text-white hover:text-purple-400">
+                <Youtube className="w-9 h-9 text-purple-900" />
               </a>
 
               
