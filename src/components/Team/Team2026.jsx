@@ -24,8 +24,10 @@ const vicePresidents = [
   { name: 'Ujjwal Raj ', role: 'Member', file: 'm4.png', linkedin: 'https://www.linkedin.com/in/ujjwal-raj-450125281?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' },
   { name: 'Jaydev Sharma ', role: 'Member', file: 'm5.png', linkedin: 'https://www.linkedin.com/in/jaydev-sharma-980216384' },
   { name: 'Vartika Joshi  ', role: 'Member', file: 'm6.png', linkedin: 'https://www.linkedin.com/in/vartika-joshi-8981b7370?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
-  { name: 'Avinash Kumar ', role: 'Member', file: 'm7.png', linkedin: '#' },
-  { name: 'Mayank  Verma', role: 'Member', file: 'm8.png', linkedin: '#' },
+  { name: 'Aarya Saini ', role: 'Member', file: 'm7.png', linkedin: 'https://www.linkedin.com/in/aarya-saini-a9597537a?utm_source=share_via&utm_content=profile&utm_medium=member_android' },
+  { name: 'Avinash Kumar ', role: 'Member', file: 'm8.png', linkedin: '#' },
+  { name: 'Mayank  Verma', role: 'Member', file: 'm9.png', linkedin: '#' },
+  { name: 'Pragati Mishra', role: 'Member', file: 'm10.png', linkedin: '#' },
 ];
 
 function MemberCard({ name, role, file, linkedin }) {

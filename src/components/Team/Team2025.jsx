@@ -19,19 +19,18 @@ const president = {
 };
 
 const vicePresidents = [
-  { name: 'Mansi Pokhriyal', role: 'Member', file: 'v1.png', linkedin: '' },
+  { name: 'Bhukya Krishna', role: 'Member', file: 'v1.png', linkedin: '' },
   { name: 'Satyam kumar ', role: 'Member', file: 'v2.png', linkedin: '' },
   { name: 'Sudhish Kumar ', role: 'Member', file: 'v3.png', linkedin: '' },
   { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v4.png', linkedin: '' },
     { name: 'Harshit Kansal', role: 'Member', file: 'v5.png', linkedin: '' },
-  { name: 'Satyam kumar ', role: 'Member', file: 'v6.png', linkedin: '' },
-  { name: 'Sudhish Kumar ', role: 'Member', file: 'v7.png', linkedin: '' },
-  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v8.png', linkedin: '' },
-    { name: 'Satyam kumar ', role: 'Member', file: 'v9.png', linkedin: '' },
-  { name: 'Sudhish Kumar ', role: 'Member', file: 'v10.png', linkedin: '' },
-  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v11.png', linkedin: '' },
-  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v12.png', linkedin: '' },
-  { name: 'Rohan Kumar Pandey  ', role: 'Member', file: 'v13.png', linkedin: '' },
+  { name: 'Deendayal ', role: 'Member', file: 'v6.png', linkedin: '' },
+  { name: 'Ishaan Sugandh', role: 'Member', file: 'v7.png', linkedin: '' },
+  { name: 'Ayan', role: 'Member', file: 'v8.png', linkedin: '' },
+    { name: 'Akash kumar ', role: 'Member', file: 'v9.png', linkedin: '' },
+  { name: 'Raman ', role: 'Member', file: 'v10.png', linkedin: '' },
+  { name: 'Sanjeev Sharma ', role: 'Member', file: 'v11.png', linkedin: '' },
+  { name: 'Utkarsh Gupta', role: 'Member', file: 'v12.png', linkedin: '' },
 ];
 
 function MemberCard({ name, role, file, linkedin }) {
